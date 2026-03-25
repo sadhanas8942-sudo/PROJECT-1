@@ -1,0 +1,10 @@
+# Temperature Conversion Tool
+Celsius to Fahrenheit: F = (C × 9/5) + 32
+
+Steps:
+1. Input Celsius temperature
+2. Multiply by 9, divide by 5
+3. Add 32
+4. Display Fahrenheit result
+
+Example: 25°C = (25×9/5)+32 = 77°F
